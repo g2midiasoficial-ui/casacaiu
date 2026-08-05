@@ -1,0 +1,6 @@
+{
+  "name": "A Casa Caiu - Curso e Mentoria",
+  "description": "Página de vendas de alta conversão para o curso e mentoria A Casa Caiu com VSL, módulos, depoimentos, ofertas e checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
